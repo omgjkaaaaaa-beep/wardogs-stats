@@ -1,7 +1,7 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-11-30T22:36:57.282874+00:00",
-  "player_count": 42789,
+  "updated_at": "2026-12-01T11:52:13.611212+00:00",
+  "player_count": 28572,
   "achievements": [
     {
       "name": "ACH_TUTORIAL_COMPLETED",
@@ -19,7 +19,7 @@
       "name": "ACH_ECONOMY_SINGLE_LIFE_PROFIT",
       "title": "Толстая пачка",
       "description": "Получите 100 000 долларов чистой прибыли за одну жизнь.",
-      "percent": 27.9
+      "percent": 27.8
     },
     {
       "name": "ACH_TUTORIAL_PUNCH_KRISTOPHER",
@@ -43,13 +43,13 @@
       "name": "ACH_SURVIVAL_CONTROL_ZONE_SURVIVOR",
       "title": "Выживший в зоне контроля",
       "description": "Проведите 60 минут в зоне контроля, не погибнув.",
-      "percent": 11.1
+      "percent": 11.0
     },
     {
       "name": "ACH_MATCH_CLEAN_SWEEP",
       "title": "Победа всухую",
       "description": "Выиграйте матч, не позволив другим командам заработать ни одного очка.",
-      "percent": 10.7
+      "percent": 10.6
     },
     {
       "name": "ACH_COMBAT_DEFIBRILLATOR_KILL",
@@ -61,7 +61,7 @@
       "name": "ACH_SHOOTINGRANGE_SOUND_THE_HORN",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 1.5
+      "percent": 1.3
     },
     {
       "name": "ACH_LOGISTICS_CAR_JACKER",

@@ -1,7 +1,23 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-10T09:38:44.698355+00:00",
+  "updated_at": "2026-12-11T03:28:32.180695+00:00",
   "news": [
+    {
+      "id": "1851729137115677",
+      "title": "WARDOGS | What's Next in 2027?",
+      "summary": null,
+      "translated": false,
+      "date": 1796926009,
+      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1851729137115677"
+    },
+    {
+      "id": "1851729137113863",
+      "title": "WARDOGS | Minor Patch 0.3.3",
+      "summary": null,
+      "translated": false,
+      "date": 1796896814,
+      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1851729137113863"
+    },
     {
       "id": "1849827110448090",
       "title": "WARDOGS | Minor Patch 0.32",
@@ -65,22 +81,6 @@
       "translated": false,
       "date": 1792058352,
       "url": "https://steamcommunity.com/games/1867240/announcements/detail/1846651706677015"
-    },
-    {
-      "id": "1846651706674560",
-      "title": "WARDOGS | Season 02 Patch Notes",
-      "summary": null,
-      "translated": false,
-      "date": 1791989977,
-      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1846651706674560"
-    },
-    {
-      "id": "1846018067933823",
-      "title": "WARDOGS | Season 02 Preview",
-      "summary": null,
-      "translated": false,
-      "date": 1791561614,
-      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1846018067933823"
     }
   ],
   "source": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1867240&count=10&maxlength=0&feeds=steam_community_announcements"

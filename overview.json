@@ -1,7 +1,7 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-15T05:08:56.341008+00:00",
-  "player_count": 23796,
+  "updated_at": "2026-12-16T01:12:21.745192+00:00",
+  "player_count": 28619,
   "achievements": [
     {
       "name": "ACH_TUTORIAL_COMPLETED",
@@ -31,7 +31,7 @@
       "name": "ACH_COMBAT_LONG_SHOT",
       "title": "Дальний выстрел",
       "description": "Убейте противника с расстояния более 950 метров.",
-      "percent": 14.6
+      "percent": 14.7
     },
     {
       "name": "ACH_ECONOMY_TOP_CASH_EARNER",
@@ -61,7 +61,7 @@
       "name": "ACH_SHOOTINGRANGE_SOUND_THE_HORN",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 2.0
+      "percent": 2.1
     },
     {
       "name": "ACH_LOGISTICS_CAR_JACKER",
@@ -73,7 +73,7 @@
       "name": "ACH_COMBAT_HES_BEHIND_YOU",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 0.1
+      "percent": 0.2
     },
     {
       "name": "ACH_HOTZONE_SLOT_MACHINE",

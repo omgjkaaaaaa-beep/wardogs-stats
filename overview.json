@@ -1,7 +1,7 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-22T08:54:46.648236+00:00",
-  "player_count": 15407,
+  "updated_at": "2026-12-22T16:46:31.503511+00:00",
+  "player_count": 28934,
   "achievements": [
     {
       "name": "ACH_TUTORIAL_COMPLETED",
@@ -61,7 +61,7 @@
       "name": "ACH_SHOOTINGRANGE_SOUND_THE_HORN",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 2.1
+      "percent": 2.2
     },
     {
       "name": "ACH_LOGISTICS_CAR_JACKER",

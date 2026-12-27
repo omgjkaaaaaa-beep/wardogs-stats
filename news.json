@@ -1,7 +1,15 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-26T20:54:18.823475+00:00",
+  "updated_at": "2026-12-27T00:49:32.927904+00:00",
   "news": [
+    {
+      "id": "1852363463766432",
+      "title": "WARDOGS | Improving Match Quality – New Ping Limits",
+      "summary": null,
+      "translated": false,
+      "date": 1798319451,
+      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1852363463766432"
+    },
     {
       "id": "1851729137115677",
       "title": "WARDOGS | What's Next in 2027?",
@@ -73,14 +81,6 @@
       "translated": false,
       "date": 1793991618,
       "url": "https://steamcommunity.com/games/1867240/announcements/detail/1848664643347097"
-    },
-    {
-      "id": "1846651706677015",
-      "title": "WARDOGS | SEASON 02 IS NOW LIVE",
-      "summary": null,
-      "translated": false,
-      "date": 1792058352,
-      "url": "https://steamcommunity.com/games/1867240/announcements/detail/1846651706677015"
     }
   ],
   "source": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1867240&count=10&maxlength=0&feeds=steam_community_announcements"

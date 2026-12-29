@@ -1,7 +1,7 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-29T09:37:00.097212+00:00",
-  "player_count": 15525,
+  "updated_at": "2026-12-29T18:01:23.324721+00:00",
+  "player_count": 32588,
   "achievements": [
     {
       "name": "ACH_TUTORIAL_COMPLETED",
@@ -37,7 +37,7 @@
       "name": "ACH_ECONOMY_TOP_CASH_EARNER",
       "title": "Главный пёс",
       "description": "Завершите матч с наибольшим заработком среди игроков всех команд.",
-      "percent": 11.8
+      "percent": 11.7
     },
     {
       "name": "ACH_SURVIVAL_CONTROL_ZONE_SURVIVOR",
@@ -61,7 +61,7 @@
       "name": "ACH_SHOOTINGRANGE_SOUND_THE_HORN",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 2.4
+      "percent": 2.6
     },
     {
       "name": "ACH_LOGISTICS_CAR_JACKER",

@@ -1,7 +1,7 @@
 {
   "app_id": 1867240,
-  "updated_at": "2026-12-31T10:56:16.144130+00:00",
-  "player_count": 17235,
+  "updated_at": "2026-12-31T18:46:23.447978+00:00",
+  "player_count": 24904,
   "achievements": [
     {
       "name": "ACH_TUTORIAL_COMPLETED",
@@ -25,7 +25,7 @@
       "name": "ACH_TUTORIAL_PUNCH_KRISTOPHER",
       "title": "Как грубо",
       "description": "Скрытое достижение: описание не опубликовано разработчиком.",
-      "percent": 17.8
+      "percent": 17.7
     },
     {
       "name": "ACH_COMBAT_LONG_SHOT",
@@ -37,7 +37,7 @@
       "name": "ACH_ECONOMY_TOP_CASH_EARNER",
       "title": "Главный пёс",
       "description": "Завершите матч с наибольшим заработком среди игроков всех команд.",
-      "percent": 11.8
+      "percent": 11.7
     },
     {
       "name": "ACH_SURVIVAL_CONTROL_ZONE_SURVIVOR",
@@ -61,7 +61,7 @@
       "name": "ACH_SHOOTINGRANGE_SOUND_THE_HORN",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 2.5
+      "percent": 2.7
     },
     {
       "name": "ACH_LOGISTICS_CAR_JACKER",
@@ -79,7 +79,7 @@
       "name": "ACH_HOTZONE_SLOT_MACHINE",
       "title": "Новое достижение",
       "description": "Описание ещё не перевели.",
-      "percent": 0.1
+      "percent": 0.2
     },
     {
       "name": "ACH_ECONOMY_LOADOUT_SPEND",
